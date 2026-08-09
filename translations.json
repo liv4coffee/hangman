@@ -1,0 +1,32 @@
+{
+  "en": {
+    "menu": "Press 'Enter' to continue. To change the language type {languages}.\n",
+    "pick_difficulty": "Difficulty (pick easy, medium, hard): ",
+    "word": "Word: ",
+    "not_included": ", not included: ",
+    "guess_letter": "Guess a letter or a word: ",
+    "welcome": "Welcome to Hangman!\nYou have {lives} guesses to save {name}'s life.\nFind the word fast: {word}",
+    "input_warning": "Please enter letters only.",
+    "repetition_warning": "You already guessed that letter.",
+    "not_the_word": "{guess} is not the word.",
+    "you_won": "{word}\nYou saved {name}'s life. You may call yourself a hero!",
+    "you_lost": "{name}'s dead (x_x)\nThe word was {word}.",
+    "score": "Score:",
+    "play_again": "Press Enter to play again. To change the language press L. To exit press X.\n"
+  },
+  "de": {
+    "menu": "Druecke 'Enter' um fortzufahren. Um die Sprache zu aendern gebe {languages} ein.\n",
+    "pick_difficulty": "Schwierigkit (einfach, mittel, schwer): ",
+    "word": "Wort: ",
+    "not_included": ", nicht enthalten: ",
+    "guess_letter": "Rate einen Buchstaben oder ein Wort: ",
+    "welcome": "Willkommen zu Galgenmaennchen!\nDu hast {lives} Versuche um {name} zu retten.\nErrate das Wort schnell: {word}",
+    "input_warning": "Bitte verwende nur Buchstaben.",
+    "repetition_warning": "Den Buchstaben hast du schon gefunden.",
+    "not_the_word": "{guess} ist nicht das Wort.",
+    "you_won": "{word}\nDu hast {name} gerettet. Du bist ein wahre/r Held*in!",
+    "you_lost": "{name} ist tot (x_x)\nDas Wort war {word}.",
+    "score": "Erfolge:",
+    "play_again": "Druecke Enter um noch einmal zu spielen. Um die Sprache zu aendern druecke L. Um das Spiel zu beenden druecke X.\n"
+  }
+}
