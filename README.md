@@ -18,5 +18,4 @@ but I decided to add them as I was learning about them.
 ## How to run
 python hangman.py
 
-Just try it out and see ;)
 
